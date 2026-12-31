@@ -7,7 +7,7 @@ Chú mèo nhỏ chạy theo con trỏ chuột, dành cho Windows 10 và 11.
 - App tự tìm và thay bản mới. Nhân vật và cài đặt được giữ nguyên.
 - Tắt nhanh: `Ctrl + Alt + Shift + C`, hoặc bấm chuột phải vào biểu tượng ở góc màn hình.
   
-============================================================================================
+=========================================
 
 A little cat that follows your mouse cursor—for Windows 10 and 11.
 
