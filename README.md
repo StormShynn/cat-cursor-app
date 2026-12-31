@@ -2,7 +2,7 @@
 
 Chú mèo nhỏ chạy theo con trỏ chuột, dành cho Windows 10 và 11.
 
-**[Tải về](https://github.com/StormShynn/em-be-ghe/releases/latest/download/Cat-Cursor.exe)**
+**[Tải về](https://github.com/StormShynn/cat-cursor-app/releases/latest/download/Cat-Cursor.exe)**
 
 - Không cần cài đặt: tải về, để ở thư mục bạn thích rồi mở.
 - Nếu Windows hiện "Windows protected your PC", bấm **More info** rồi **Run anyway**. App chưa có chữ ký số.
